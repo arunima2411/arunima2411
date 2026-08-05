@@ -1,10 +1,8 @@
-- 👋 Hi, I’m @arunima2411
-- 👀 I’m interested in web designing
-- 🌱 I’m currently learning backend
-- 💞️ I’m looking to collaborate on github
-- 📫 How to reach me - mail me: arunimagupta2411@gmail.com
+## Hi, I'm Arunima 👋
 
-<!---
-arunima2411/arunima2411 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+💻 Former Software Engineer at KFin Technologies
+🎓 Incoming MSc Information Systems @ University College Dublin
+📊 Learning Data Analytics & Machine Learning
+⚙️ Backend Development | Node.js | SQL | Python | Django
+🚀 Building software and data-driven projects
+📫 Email: arunimagupta2411@gmail.com
