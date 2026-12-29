@@ -1,8 +1,8 @@
 ## Hi, I'm Arunima 👋
 
-💻 Former Software Engineer at KFin Technologies
+🎓 MSc Information Systems @ University College Dublin
 
-🎓 Incoming MSc Information Systems @ University College Dublin
+💻 Former Software Engineer at KFin Technologies
 
 📊 Learning Data Analytics & Machine Learning
 
